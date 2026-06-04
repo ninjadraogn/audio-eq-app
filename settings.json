@@ -1,0 +1,21 @@
+{
+  "eq_bands": [
+    2.1555209953343706,
+    0.0,
+    2.3094867807153996,
+    1.6936236391912907,
+    1.8475894245723161,
+    3.5412130637636103,
+    3.695178849144636,
+    3.3872472783825813,
+    1.8475894245723161,
+    1.8475894245723161
+  ],
+  "eq_enabled": true,
+  "surround_idx": 0,
+  "voice_boost": true,
+  "preset": "Flat",
+  "input_device": "All system audio  (Auto)",
+  "output_device": "Default",
+  "hrtf_subject": "/home/david/audio_eq_app/cipic_021.npz"
+}
